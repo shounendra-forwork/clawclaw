@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "lastGood": {
+    "openai": "openai:default"
+  },
+  "usageStats": {
+    "openai:default": {
+      "errorCount": 0,
+      "lastUsed": 1776596477197,
+      "lastFailureAt": 1776362493594
+    }
+  }
+}

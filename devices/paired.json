@@ -1,0 +1,88 @@
+{
+  "97f39a475f892874d93264526da08195c3289dcaf92785beb302f0cad3e980f3": {
+    "deviceId": "97f39a475f892874d93264526da08195c3289dcaf92785beb302f0cad3e980f3",
+    "publicKey": "sq1hbV3gPH4yDjv-edBsAOUM_0cJDP80O20DLL9QAk8",
+    "platform": "win32",
+    "clientId": "cli",
+    "clientMode": "cli",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.admin",
+      "operator.read",
+      "operator.write",
+      "operator.approvals",
+      "operator.pairing",
+      "operator.talk.secrets"
+    ],
+    "approvedScopes": [
+      "operator.admin",
+      "operator.read",
+      "operator.write",
+      "operator.approvals",
+      "operator.pairing",
+      "operator.talk.secrets"
+    ],
+    "tokens": {
+      "operator": {
+        "token": "-K-aXTjXG-oWtkBdSIJLd1jhoJqQAaynJP3cO5qHQ_U",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing",
+          "operator.read",
+          "operator.talk.secrets",
+          "operator.write"
+        ],
+        "createdAtMs": 1776027608734
+      }
+    },
+    "createdAtMs": 1776027608734,
+    "approvedAtMs": 1776027608734
+  },
+  "904c178cbfcdb6b43dd4c3309710df9b4a944085bf1e48b5bc44aed11e523f4a": {
+    "deviceId": "904c178cbfcdb6b43dd4c3309710df9b4a944085bf1e48b5bc44aed11e523f4a",
+    "publicKey": "Fc3mVzb6Aw1YjM3c-bpBVHTfy96uLMZVxxrmvQek6F4",
+    "platform": "Win32",
+    "clientId": "openclaw-control-ui",
+    "clientMode": "webchat",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.admin",
+      "operator.read",
+      "operator.write",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "approvedScopes": [
+      "operator.admin",
+      "operator.read",
+      "operator.write",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "tokens": {
+      "operator": {
+        "token": "5pXcEhnqZM5SapklhaAKBS1qlI2hEkBVmshEE7wVG8I",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing",
+          "operator.read",
+          "operator.write"
+        ],
+        "createdAtMs": 1776230330813,
+        "lastUsedAtMs": 1776452084577
+      }
+    },
+    "createdAtMs": 1776230330813,
+    "approvedAtMs": 1776230330813
+  }
+}

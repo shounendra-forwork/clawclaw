@@ -1,0 +1,33 @@
+# OpenClaw System & Logs
+logs/
+completions/
+sessions/
+media/
+subagents/
+trash/
+
+# Auth & Secrets
+**/auth-profiles.json
+**/auth-state.json
+**/device-auth.json
+openclaw.json.secret
+
+# Backups and Temp files
+*.bak
+*.bak.*
+*.tmp
+*.log
+openclaw.json.prs-lane-backup
+
+# Dynamic state files (session markers)
+update-check.json
+restart-sentinel.json
+update-offset-default.json
+exec-approvals.json
+
+# Credentials (redundant if stored in credentials/)
+credentials/
+
+# OS files
+.DS_Store
+Thumbs.db
